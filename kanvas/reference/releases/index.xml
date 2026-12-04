@@ -1,4 +1,368 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on Layer5 Documentation</title><link>/kanvas/reference/releases/</link><description>Recent content in Releases on Layer5 Documentation</description><generator>Hugo</generator><language>en</language><atom:link href="/kanvas/reference/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>v1.0.72-1</title><link>/kanvas/reference/releases/v1.0.72-1/</link><pubDate>Tue, 20 Oct 2026 22:11:00 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.72-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on Layer5 Documentation</title><link>/kanvas/reference/releases/</link><description>Recent content in Releases on Layer5 Documentation</description><generator>Hugo</generator><language>en</language><atom:link href="/kanvas/reference/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>v1.0.85-1</title><link>/kanvas/reference/releases/v1.0.85-1/</link><pubDate>Sun, 29 Nov 2026 23:11:06 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.85-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.84-1</title><link>/kanvas/reference/releases/v1.0.84-1/</link><pubDate>Sat, 28 Nov 2026 22:01:40 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.84-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(ui): type-check Kanvas against Sistent 0.24.3 @leecalcote (#4456)&lt;/li&gt;
+&lt;li&gt;ci: derive MESHERY_EXTENSIONS_PATH from github.workspace for self-hosted runners @leecalcote (#4455)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hortison, @l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.83-1</title><link>/kanvas/reference/releases/v1.0.83-1/</link><pubDate>Sat, 21 Nov 2026 23:39:52 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.83-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ci: move eligible Actions jobs to self-hosted staging runners @yi-nuo426 (#4453)&lt;/li&gt;
+&lt;li&gt;ci(ui): pin Jest to two workers for the self-hosted runners @yi-nuo426 (#4451)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.82-1</title><link>/kanvas/reference/releases/v1.0.82-1/</link><pubDate>Wed, 18 Nov 2026 08:24:55 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.82-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ci(kubernetes): add staging ARC scale set for meshery-extensions @yi-nuo426 (#4449)&lt;/li&gt;
+&lt;li&gt;ci: select Kanvas UI runner with CI_RUNNER_LABEL @yi-nuo426 (#4448)&lt;/li&gt;
+&lt;li&gt;chore: bump @meshery/schemas to v1.3.120 @leecalcote (#4446)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io, @leecalcote, @simihablo and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.81-1</title><link>/kanvas/reference/releases/v1.0.81-1/</link><pubDate>Tue, 17 Nov 2026 10:24:36 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.81-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;chore: bump @meshery/schemas to v1.3.120 @leecalcote (#4446)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io, @leecalcote and @simihablo&lt;/p&gt;</description></item><item><title>v1.0.80-2</title><link>/kanvas/reference/releases/v1.0.80-2/</link><pubDate>Tue, 17 Nov 2026 00:29:03 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.80-2/</guid><description>&lt;p&gt;null&lt;/p&gt;</description></item><item><title>v1.0.80-1</title><link>/kanvas/reference/releases/v1.0.80-1/</link><pubDate>Mon, 16 Nov 2026 21:36:58 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.80-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io&lt;/p&gt;</description></item><item><title>v1.0.79-2</title><link>/kanvas/reference/releases/v1.0.79-2/</link><pubDate>Mon, 16 Nov 2026 20:19:52 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.79-2/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;build(live-check): add a scripted live check against a pinned Meshery Server @yi-nuo426 (#4439)&lt;/li&gt;
+&lt;li&gt;[Kanvas] Cut Designer click latency, wire adaptive render signal, ship embed stylesheet @leecalcote (#4438)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@carlosriosilva, @l5io, @leecalcote, @miacycle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.79-1</title><link>/kanvas/reference/releases/v1.0.79-1/</link><pubDate>Fri, 13 Nov 2026 07:03:58 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.79-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io&lt;/p&gt;</description></item><item><title>v1.0.78-1</title><link>/kanvas/reference/releases/v1.0.78-1/</link><pubDate>Thu, 12 Nov 2026 20:46:10 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.78-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(ui): return the validation tap listener&amp;rsquo;s unsubscribe @yi-nuo426 (#4437)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.77-2</title><link>/kanvas/reference/releases/v1.0.77-2/</link><pubDate>Thu, 12 Nov 2026 20:38:40 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.77-2/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(ui): restore two-column layout in component configurator forms @leecalcote (#4436)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.77-1</title><link>/kanvas/reference/releases/v1.0.77-1/</link><pubDate>Thu, 12 Nov 2026 20:18:28 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.77-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io&lt;/p&gt;</description></item><item><title>v1.0.76-1</title><link>/kanvas/reference/releases/v1.0.76-1/</link><pubDate>Thu, 12 Nov 2026 02:13:41 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.76-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(renderer): make node animations work on compound nodes, start on load, and respect reduced motion @yi-nuo426 (#4419)&lt;/li&gt;
+&lt;li&gt;fix(editor): make component position updates durable, reported, and safe around undo and read-only mode @yi-nuo426 (#4420)&lt;/li&gt;
+&lt;li&gt;test(videos): wait for d11 merge to finish and commit the fixed-build defect baseline @yi-nuo426 (#4428)&lt;/li&gt;
+&lt;li&gt;fix(editor): make Pencil, connector snapping and shape drops reliable on the whiteboard @yi-nuo426 (#4426)&lt;/li&gt;
+&lt;li&gt;fix(editor): match existing components when merging a design instead of duplicating them @yi-nuo426 (#4425)&lt;/li&gt;
+&lt;li&gt;fix(ui): keep Deployment containers out of the Annotations layer and release pen-connector bindings @yi-nuo426 (#4418)&lt;/li&gt;
+&lt;li&gt;internal: Kanvas content for internal.layer5.io and redeploy dispatch @yi-nuo426 (#4435)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@CodeAhmedJamil, @jamieplu, @l5io, @leecalcote, @ritzorama, @winkletinkle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.75-2</title><link>/kanvas/reference/releases/v1.0.75-2/</link><pubDate>Thu, 05 Nov 2026 00:52:22 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.75-2/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;feat(editor): send design-validation metadata and operation-failure events @leecalcote (#4432)
+&lt;ul&gt;
+&lt;li&gt;Design validation now records &lt;code&gt;pattern/validate&lt;/code&gt; events in the v1beta3 design-event shape: design identity, an absolute link to the design, status &lt;code&gt;success&lt;/code&gt; or &lt;code&gt;failed&lt;/code&gt;, and up to 20 errors as &lt;code&gt;{code, componentId}&lt;/code&gt; with &lt;code&gt;errorCount&lt;/code&gt; and &lt;code&gt;truncated&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;When the validator itself can&amp;rsquo;t run, Kanvas records a severity-error &lt;code&gt;pattern/validate&lt;/code&gt; event with status &lt;code&gt;error&lt;/code&gt; and an error code of &lt;code&gt;validator-no-result&lt;/code&gt; or &lt;code&gt;validator-exception&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Requires Meshery Server v1.0.58 or later.&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.75-1</title><link>/kanvas/reference/releases/v1.0.75-1/</link><pubDate>Tue, 03 Nov 2026 23:01:25 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.75-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(whiteboard): keep node toolbar and its popovers clear of the header and bottom dock @yi-nuo426 (#4421)&lt;/li&gt;
+&lt;li&gt;fix(renderer): lay out only unpositioned alias children, once, and persist their positions @yi-nuo426 (#4424)&lt;/li&gt;
+&lt;li&gt;fix(renderer): position compound leaves only and keep on-axis stored positions @yi-nuo426 (#4415)&lt;/li&gt;
+&lt;li&gt;test(capture): measure Kanvas capture defects live and record a kanvas.new baseline @yi-nuo426 (#4414)&lt;/li&gt;
+&lt;li&gt;docs: symlink the secondary agent instruction file to AGENTS.md @ritzorama (#4400)&lt;/li&gt;
+&lt;li&gt;docs: add worktree and no-mistakes workflow guidance to AGENTS.md @CodeAhmedJamil (#4399)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@CodeAhmedJamil, @l5io, @leecalcote, @ritzorama, @winkletinkle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.74-1</title><link>/kanvas/reference/releases/v1.0.74-1/</link><pubDate>Thu, 22 Oct 2026 07:52:00 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.74-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io&lt;/p&gt;</description></item><item><title>v1.0.73-1</title><link>/kanvas/reference/releases/v1.0.73-1/</link><pubDate>Thu, 22 Oct 2026 07:21:56 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.73-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io&lt;/p&gt;</description></item><item><title>v1.0.72-4</title><link>/kanvas/reference/releases/v1.0.72-4/</link><pubDate>Wed, 21 Oct 2026 04:32:57 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.72-4/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io&lt;/p&gt;</description></item><item><title>v1.0.72-3</title><link>/kanvas/reference/releases/v1.0.72-3/</link><pubDate>Wed, 21 Oct 2026 04:14:48 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.72-3/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(graphql): build the plugin inside the Meshery server&amp;rsquo;s build image @leecalcote (#4398)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.72-2</title><link>/kanvas/reference/releases/v1.0.72-2/</link><pubDate>Wed, 21 Oct 2026 03:51:42 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.72-2/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+ What&amp;rsquo;s New
+ &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;h2 id="-general" class="heading-link"&gt;
+ 🔤 General
+ &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(graphql): build the plugin with the Meshery server&amp;rsquo;s Go toolchain and tags @leecalcote (#4397)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.72-1</title><link>/kanvas/reference/releases/v1.0.72-1/</link><pubDate>Tue, 20 Oct 2026 22:11:00 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.72-1/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
  What&amp;rsquo;s New
  &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
@@ -525,7 +889,7 @@
  &lt;a href="#-general" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;docs: rendering-engine diligence — React Flow vs Cytoscape (+ POC) @ritzorama (#4283)&lt;/li&gt;
+&lt;li&gt;docs: rendering-engine diligence - React Flow vs Cytoscape (+ POC) @ritzorama (#4283)&lt;/li&gt;
 &lt;li&gt;docs: progressive-disclosure agent instructions + ecosystem-shared directives @leecalcote (#4282)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -1322,7 +1686,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1351,7 +1715,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1380,7 +1744,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1409,7 +1773,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1438,7 +1802,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1467,7 +1831,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1496,7 +1860,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1525,7 +1889,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1554,7 +1918,7 @@
  &lt;a href="#-maintenance" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;test(e2e): fix CI timeout failures — raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
+&lt;li&gt;test(e2e): fix CI timeout failures - raise timeout, halve workers, decouple XState wait @leecalcote (#4176)&lt;/li&gt;
 &lt;li&gt;Fix copy, paste, and duplicate hotkeys in Kanvas Designer @leecalcote (#4167)&lt;/li&gt;
 &lt;li&gt;CI: Block PR gate until remote E2E tests complete @leecalcote (#4175)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1950,7 +2314,7 @@
 &lt;li&gt;fix duplicate element test @leecalcote (#4063)&lt;/li&gt;
 &lt;li&gt;fix: correct URL query string in deploy/undeploy endpoints @alexquincy (#4058)&lt;/li&gt;
 &lt;li&gt;chore: fix import order in designs.ts @leecalcote (#4055)&lt;/li&gt;
-&lt;li&gt;chore: add .claude/settings.local.json to .gitignore @alexquincy (#4056)&lt;/li&gt;
+&lt;li&gt;chore: add agent config to .gitignore @alexquincy (#4056)&lt;/li&gt;
 &lt;li&gt;additional package added @leecalcote (#4044)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -2048,7 +2412,7 @@
 &lt;ul&gt;
 &lt;li&gt;new skill @marblom007 (#4033)&lt;/li&gt;
 &lt;li&gt;[meshmap] Apply PR #4036 review follow-ups for SwipeableViews and Relay artifacts @&lt;a href="https://github.com/apps/copilot-swe-agent"&gt;copilot-swe-agent[bot]&lt;/a&gt; (#4037)&lt;/li&gt;
-&lt;li&gt;chore: add Claude Code automations @leecalcote (#4024)&lt;/li&gt;
+&lt;li&gt;chore: add coding agent automations @leecalcote (#4024)&lt;/li&gt;
 &lt;li&gt;feat: add Kanvas watch mode and configuration hooks @miacycle (#4034)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -7265,7 +7629,7 @@ Thank you to our contributors for making this release possible:
 &lt;li&gt;fix: adjust AvatarGroup component styles for additional avatars @amitamrutiya (#3398)&lt;/li&gt;
 &lt;li&gt;add open as new option to merge modal @aabidsofi19 (#3394)&lt;/li&gt;
 &lt;li&gt;Fix some regression theme issue @amitamrutiya (#3388)&lt;/li&gt;
-&lt;li&gt;Final Meshery-Extensions Migration to MUI v5 / Sistent – (3/3) @amitamrutiya (#3385)&lt;/li&gt;
+&lt;li&gt;Final Meshery-Extensions Migration to MUI v5 / Sistent - (3/3) @amitamrutiya (#3385)&lt;/li&gt;
 &lt;li&gt;[Chore]: Bump Sistent v0.14.151 @l5io (#3386)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -7300,9 +7664,9 @@ Thank you to our contributors for making this release possible:
 &lt;ul&gt;
 &lt;li&gt;update design post endpoint @aabidsofi19 (#3384)&lt;/li&gt;
 &lt;li&gt;Add Terminal badge and make sessions collaborative @aabidsofi19 (#3382)&lt;/li&gt;
-&lt;li&gt;Upgrade Meshery-Extensions to MUI v5 / Sistent – (2/3) @amitamrutiya (#3383)&lt;/li&gt;
+&lt;li&gt;Upgrade Meshery-Extensions to MUI v5 / Sistent - (2/3) @amitamrutiya (#3383)&lt;/li&gt;
 &lt;li&gt;Remove unused visualizer dead code @amitamrutiya (#3381)&lt;/li&gt;
-&lt;li&gt;Upgrade Meshery-Extensions to MUI v5 / Sistent – (1/3) @amitamrutiya (#3375)&lt;/li&gt;
+&lt;li&gt;Upgrade Meshery-Extensions to MUI v5 / Sistent - (1/3) @amitamrutiya (#3375)&lt;/li&gt;
 &lt;li&gt;Bump @typescript-eslint/eslint-plugin from 8.12.0 to 8.23.0 in /meshmap @&lt;a href="https://github.com/apps/dependabot"&gt;dependabot[bot]&lt;/a&gt; (#3379)&lt;/li&gt;
 &lt;li&gt;update mime types for iac @aabidsofi19 (#3377)&lt;/li&gt;
 &lt;li&gt;[Chore]: Bump Sistent v0.14.150 @l5io (#3376)&lt;/li&gt;

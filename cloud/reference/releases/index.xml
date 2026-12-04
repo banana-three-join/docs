@@ -1,4 +1,694 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on Layer5 Documentation</title><link>/cloud/reference/releases/</link><description>Recent content in Releases on Layer5 Documentation</description><generator>Hugo</generator><language>en</language><atom:link href="/cloud/reference/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>v1.0.304</title><link>/cloud/reference/releases/v1.0.304/</link><pubDate>Tue, 20 Oct 2026 08:02:18 +0000</pubDate><guid>/cloud/reference/releases/v1.0.304/</guid><description>&lt;ul&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on Layer5 Documentation</title><link>/cloud/reference/releases/</link><description>Recent content in Releases on Layer5 Documentation</description><generator>Hugo</generator><language>en</language><atom:link href="/cloud/reference/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>v1.0.414</title><link>/cloud/reference/releases/v1.0.414/</link><pubDate>Fri, 04 Dec 2026 13:03:23 +0000</pubDate><guid>/cloud/reference/releases/v1.0.414/</guid><description>&lt;ul&gt;
+&lt;li&gt;test(handlers): seed Provider Organization in token-mint DB test fixtures @leecalcote (#6601)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.413</title><link>/cloud/reference/releases/v1.0.413/</link><pubDate>Fri, 04 Dec 2026 11:58:08 +0000</pubDate><guid>/cloud/reference/releases/v1.0.413/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): send tenant transactional email from organization templates @leecalcote (#6600)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @sarajkrishnasingh&lt;/p&gt;</description></item><item><title>v1.0.412</title><link>/cloud/reference/releases/v1.0.412/</link><pubDate>Thu, 03 Dec 2026 23:07:26 +0000</pubDate><guid>/cloud/reference/releases/v1.0.412/</guid><description>&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+No contributors&lt;/p&gt;</description></item><item><title>v1.0.411</title><link>/cloud/reference/releases/v1.0.411/</link><pubDate>Thu, 03 Dec 2026 00:54:55 +0000</pubDate><guid>/cloud/reference/releases/v1.0.411/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): send a real test email through the organization SMTP relay @leecalcote (#6597)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote&lt;/p&gt;</description></item><item><title>v1.0.410</title><link>/cloud/reference/releases/v1.0.410/</link><pubDate>Wed, 02 Dec 2026 22:10:23 +0000</pubDate><guid>/cloud/reference/releases/v1.0.410/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(handlers): send a real EHLO name instead of localhost on mail relays @yi-nuo426 (#6596)&lt;/li&gt;
+&lt;li&gt;ci-runners: switch blowhorn runners to the baked staging image @leecalcote (#6595)&lt;/li&gt;
+&lt;li&gt;ci-runners: add values for the blowhorn-staging-runners scale set @leecalcote (#6594)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.409</title><link>/cloud/reference/releases/v1.0.409/</link><pubDate>Tue, 01 Dec 2026 21:36:31 +0000</pubDate><guid>/cloud/reference/releases/v1.0.409/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(content-items): approval for AI app writes is a plan entitlement @alexquincy (#6593)&lt;/li&gt;
+&lt;li&gt;[ui] Edit User dialog: show and write roles for the current organization only @leecalcote (#6590)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy, @leecalcote and @michaelvance092&lt;/p&gt;</description></item><item><title>v1.0.408</title><link>/cloud/reference/releases/v1.0.408/</link><pubDate>Tue, 01 Dec 2026 16:43:20 +0000</pubDate><guid>/cloud/reference/releases/v1.0.408/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(install): trust root Blowhorn MCP audiences @leecalcote (#6588)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hortison, @leecalcote and @marblom007&lt;/p&gt;</description></item><item><title>v1.0.407</title><link>/cloud/reference/releases/v1.0.407/</link><pubDate>Tue, 01 Dec 2026 06:38:04 +0000</pubDate><guid>/cloud/reference/releases/v1.0.407/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(events): apply the getEvents createdAt bounds in GetAllEvents (meshery/schemas#1397) @leecalcote (#6586)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote&lt;/p&gt;</description></item><item><title>v1.0.406</title><link>/cloud/reference/releases/v1.0.406/</link><pubDate>Tue, 01 Dec 2026 05:40:53 +0000</pubDate><guid>/cloud/reference/releases/v1.0.406/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(profile): more social link types, and accept a handle or a URL @leecalcote (#6585)&lt;/li&gt;
+&lt;li&gt;fix(oauth): allow content:read and content:write on DCR clients @yi-nuo426 (#6571)&lt;/li&gt;
+&lt;li&gt;feat(ui): add Google Drive card to the Integrations page @yi-nuo426 (#6570)&lt;/li&gt;
+&lt;li&gt;fix: apply connection list filters to statusSummary @yi-nuo426 (#6572)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@fitzergerald, @leecalcote, @marblom007, @michaelvance092, @sarajkrishnasingh, @suttonskate and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.405</title><link>/cloud/reference/releases/v1.0.405/</link><pubDate>Mon, 30 Nov 2026 02:36:05 +0000</pubDate><guid>/cloud/reference/releases/v1.0.405/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): add Google Drive-backed media assets for content items @hamza-mohd (#6568)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.404</title><link>/cloud/reference/releases/v1.0.404/</link><pubDate>Mon, 30 Nov 2026 02:06:52 +0000</pubDate><guid>/cloud/reference/releases/v1.0.404/</guid><description>&lt;h2 id="whats-changed" class="heading-link"&gt;
+ What&amp;rsquo;s Changed
+ &lt;a href="#whats-changed" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Sign unbranded (canonical-host) mail with the built-in product name \Layer5\ for the From display name and footer copyright, instead of the Provider Organization&amp;rsquo;s live or internal name (#6569).&lt;/li&gt;
+&lt;li&gt;Keep &lt;code&gt;OrganizationVars.Name&lt;/code&gt; empty on the provider path so verification subjects stay \Verify your email address.&lt;/li&gt;
+&lt;li&gt;Clear &lt;code&gt;Name&lt;/code&gt; when the reader organization is the Provider Organization itself, so a live internal name cannot reach the subject.&lt;/li&gt;
+&lt;li&gt;Custom-domain tenant branding is unchanged and still uses the tenant organization&amp;rsquo;s own name.&lt;/li&gt;
+&lt;li&gt;Docs: AGENTS.md, the organization SMTP configuration, and the email runbook now describe this built-in product-name contract.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;fix(email): sign provider-path mail with the built-in product name @yi-nuo426 (#6569)&lt;/p&gt;</description></item><item><title>v1.0.403</title><link>/cloud/reference/releases/v1.0.403/</link><pubDate>Mon, 30 Nov 2026 00:42:12 +0000</pubDate><guid>/cloud/reference/releases/v1.0.403/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(signup): tenant-host sign-up, verification code in mail, self route statuses, connection edit timestamps @leecalcote (#6567)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote&lt;/p&gt;</description></item><item><title>v1.0.402</title><link>/cloud/reference/releases/v1.0.402/</link><pubDate>Sun, 29 Nov 2026 22:29:59 +0000</pubDate><guid>/cloud/reference/releases/v1.0.402/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(gdrive): store a Drive connection only in an organization its owner belongs to @hamza-mohd (#6565)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.401</title><link>/cloud/reference/releases/v1.0.401/</link><pubDate>Sun, 29 Nov 2026 22:04:39 +0000</pubDate><guid>/cloud/reference/releases/v1.0.401/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(server): skip non-private keys when minting a local Hydra JWT @hamza-mohd (#6564)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.400</title><link>/cloud/reference/releases/v1.0.400/</link><pubDate>Sun, 29 Nov 2026 20:49:30 +0000</pubDate><guid>/cloud/reference/releases/v1.0.400/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(signup): roll back failed API sign-ups and allow token-only self-delete @hamza-mohd (#6563)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.399</title><link>/cloud/reference/releases/v1.0.399/</link><pubDate>Sun, 29 Nov 2026 17:48:18 +0000</pubDate><guid>/cloud/reference/releases/v1.0.399/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(identity): add programmatic account sign-up REST API @hamza-mohd (#6562)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.398</title><link>/cloud/reference/releases/v1.0.398/</link><pubDate>Sun, 29 Nov 2026 14:23:32 +0000</pubDate><guid>/cloud/reference/releases/v1.0.398/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): issue keychain-scoped and expiring API tokens @hamza-mohd (#6561)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.397</title><link>/cloud/reference/releases/v1.0.397/</link><pubDate>Sun, 29 Nov 2026 05:27:07 +0000</pubDate><guid>/cloud/reference/releases/v1.0.397/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(mcp): expose content item write tools on hosted MCP @hamza-mohd (#6560)&lt;/li&gt;
+&lt;li&gt;feat(server): add approval requests for AI-created content items @hamza-mohd (#6559)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.396</title><link>/cloud/reference/releases/v1.0.396/</link><pubDate>Sun, 29 Nov 2026 04:44:58 +0000</pubDate><guid>/cloud/reference/releases/v1.0.396/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(handlers): exempt staging sign-up from reCAPTCHA via canonical host @hamza-mohd (#6558)&lt;/li&gt;
+&lt;li&gt;feat(server): scope API tokens to keychains and add optional token expiry @yi-nuo426 (#6369)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.395</title><link>/cloud/reference/releases/v1.0.395/</link><pubDate>Sun, 29 Nov 2026 03:04:47 +0000</pubDate><guid>/cloud/reference/releases/v1.0.395/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): derive Google Drive OAuth redirect URI from the served request host @hamza-mohd (#6556)&lt;/li&gt;
+&lt;li&gt;chore(deps): bump meshery/schemas to v1.3.132 @hamza-mohd (#6557)&lt;/li&gt;
+&lt;li&gt;fix(server): publish host-root issuer on canonical host (RFC 8414) @hamza-mohd (#6555)&lt;/li&gt;
+&lt;li&gt;chore(config): set Google Drive OAuth client id and redirect URL @hamza-mohd (#6554)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd, @leecalcote and @sarajkrishnasingh&lt;/p&gt;</description></item><item><title>v1.0.394</title><link>/cloud/reference/releases/v1.0.394/</link><pubDate>Sat, 28 Nov 2026 23:28:44 +0000</pubDate><guid>/cloud/reference/releases/v1.0.394/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): add Google Drive connections with dedicated OAuth @leecalcote (#6547)&lt;/li&gt;
+&lt;li&gt;chore: bump meshery/schemas to v1.3.130 and pin negative ledger values @michaelvance092 (#6552)&lt;/li&gt;
+&lt;li&gt;docs(diagnostics): provision client keys without an expiry date @leecalcote (#6551)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hamza-mohd, @leecalcote, @michaelvance092, @pontusringblom and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.393</title><link>/cloud/reference/releases/v1.0.393/</link><pubDate>Wed, 25 Nov 2026 05:37:39 +0000</pubDate><guid>/cloud/reference/releases/v1.0.393/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(support): email new support cases to the support inbox via the org relay @leecalcote (#6550)&lt;/li&gt;
+&lt;li&gt;feat(support): accept an optional activity.json bundle member @leecalcote (#6548)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy, @hortison, @l5io, @leecalcote and @marblom007&lt;/p&gt;</description></item><item><title>v1.0.392</title><link>/cloud/reference/releases/v1.0.392/</link><pubDate>Tue, 24 Nov 2026 21:44:40 +0000</pubDate><guid>/cloud/reference/releases/v1.0.392/</guid><description>&lt;ul&gt;
+&lt;li&gt;docs(runbooks): where the support-case deploy secrets come from @hortison (#6546)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hortison and @marblom007&lt;/p&gt;</description></item><item><title>v1.0.391</title><link>/cloud/reference/releases/v1.0.391/</link><pubDate>Tue, 24 Nov 2026 20:13:29 +0000</pubDate><guid>/cloud/reference/releases/v1.0.391/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(helm): deliver support-case secrets to the cloud deployment @leecalcote (#6545)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hortison, @leecalcote and @marblom007&lt;/p&gt;</description></item><item><title>v1.0.390</title><link>/cloud/reference/releases/v1.0.390/</link><pubDate>Tue, 24 Nov 2026 17:42:59 +0000</pubDate><guid>/cloud/reference/releases/v1.0.390/</guid><description>&lt;ul&gt;
+&lt;li&gt;Support cases: durable records, GitHub issue outbox, diagnostics packages (#6533) @leecalcote (#6542)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote&lt;/p&gt;</description></item><item><title>v1.0.389</title><link>/cloud/reference/releases/v1.0.389/</link><pubDate>Tue, 24 Nov 2026 02:08:11 +0000</pubDate><guid>/cloud/reference/releases/v1.0.389/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(ui): default credential create form to prometheus @yi-nuo426 (#6541)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.388</title><link>/cloud/reference/releases/v1.0.388/</link><pubDate>Tue, 24 Nov 2026 01:47:05 +0000</pubDate><guid>/cloud/reference/releases/v1.0.388/</guid><description>&lt;h2 id="-server" class="heading-link"&gt;
+ 💻 Server
+ &lt;a href="#-server" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(server): answer 409 organization_selection_required on credential list @alexquincy (#6539)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-bug-fixes" class="heading-link"&gt;
+ 🐛 Bug Fixes
+ &lt;a href="#-bug-fixes" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(server): answer 409 organization_selection_required on credential list @alexquincy (#6539)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.387</title><link>/cloud/reference/releases/v1.0.387/</link><pubDate>Tue, 24 Nov 2026 01:30:38 +0000</pubDate><guid>/cloud/reference/releases/v1.0.387/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(ui): remove old intro text above passkeys empty-state cards @miacycle (#6540)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote, @miacycle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.386</title><link>/cloud/reference/releases/v1.0.386/</link><pubDate>Tue, 24 Nov 2026 00:12:38 +0000</pubDate><guid>/cloud/reference/releases/v1.0.386/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(ui): give the passkeys page empty states a real primary action @yi-nuo426 (#6538)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.385</title><link>/cloud/reference/releases/v1.0.385/</link><pubDate>Mon, 23 Nov 2026 23:50:02 +0000</pubDate><guid>/cloud/reference/releases/v1.0.385/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(credentials): render every credential type&amp;rsquo;s edit form from @meshery/schemas @leecalcote (#6537)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.384</title><link>/cloud/reference/releases/v1.0.384/</link><pubDate>Mon, 23 Nov 2026 23:01:55 +0000</pubDate><guid>/cloud/reference/releases/v1.0.384/</guid><description>&lt;h2 id="-server" class="heading-link"&gt;
+ 💻 Server
+ &lt;a href="#-server" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(credentials): scope the credential list to the acting organization @alexquincy (#6536)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-bug-fixes" class="heading-link"&gt;
+ 🐛 Bug Fixes
+ &lt;a href="#-bug-fixes" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(credentials): scope the credential list to the acting organization @alexquincy (#6536)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.383</title><link>/cloud/reference/releases/v1.0.383/</link><pubDate>Mon, 23 Nov 2026 22:06:20 +0000</pubDate><guid>/cloud/reference/releases/v1.0.383/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(auth): render the passkeys page when the settings flow has no Kratos session @yi-nuo426 (#6535)&lt;/li&gt;
+&lt;li&gt;fix(oauth): never remember consent for clients with a private-use app scheme redirect @yi-nuo426 (#6531)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.382</title><link>/cloud/reference/releases/v1.0.382/</link><pubDate>Mon, 23 Nov 2026 21:14:04 +0000</pubDate><guid>/cloud/reference/releases/v1.0.382/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(ui): exempt reportDesktopPlatformSessions in the schemas bridge ratchet @yi-nuo426 (#6532)&lt;/li&gt;
+&lt;li&gt;fix(ui): credentials edit no longer crashes on types without a form; fallback shows version @leecalcote (#6534)&lt;/li&gt;
+&lt;li&gt;docs(runbooks): document the discuss.meshery.io forum VM and its 2026-11-18 outage @leecalcote (#6530)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote, @meshery-ci, @pontusringblom, @simihablo and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.381</title><link>/cloud/reference/releases/v1.0.381/</link><pubDate>Sat, 21 Nov 2026 19:46:12 +0000</pubDate><guid>/cloud/reference/releases/v1.0.381/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(server): answer environment/workspace orgId scope and preferences GET per contract @leecalcote (#6529)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @marblom007&lt;/p&gt;</description></item><item><title>v1.0.380</title><link>/cloud/reference/releases/v1.0.380/</link><pubDate>Sat, 21 Nov 2026 16:42:33 +0000</pubDate><guid>/cloud/reference/releases/v1.0.380/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(kratos): restore Google and GitHub sign-in in production by pairing cookie secrets @leecalcote (#6528)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @marblom007&lt;/p&gt;</description></item><item><title>v1.0.379</title><link>/cloud/reference/releases/v1.0.379/</link><pubDate>Sat, 21 Nov 2026 06:30:27 +0000</pubDate><guid>/cloud/reference/releases/v1.0.379/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(handlers): answer organization_selection_required 409 on declared operations instead of 401/404 @miacycle (#6527)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @miacycle&lt;/p&gt;</description></item><item><title>v1.0.378</title><link>/cloud/reference/releases/v1.0.378/</link><pubDate>Sat, 21 Nov 2026 02:52:18 +0000</pubDate><guid>/cloud/reference/releases/v1.0.378/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(server): refuse connection kind changes into or out of desktop @leecalcote (#6525)&lt;/li&gt;
+&lt;li&gt;feat(oauth): ask the user before granting operator-managed OAuth clients @miacycle (#6524)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy, @l5io, @leecalcote and @miacycle&lt;/p&gt;</description></item><item><title>v1.0.377</title><link>/cloud/reference/releases/v1.0.377/</link><pubDate>Sat, 21 Nov 2026 02:25:57 +0000</pubDate><guid>/cloud/reference/releases/v1.0.377/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(oauth): honour trusted MCP audiences on the canonical host @yi-nuo426 (#6518)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.376</title><link>/cloud/reference/releases/v1.0.376/</link><pubDate>Sat, 21 Nov 2026 02:00:24 +0000</pubDate><guid>/cloud/reference/releases/v1.0.376/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): store and serve desktop platform sessions @leecalcote (#6523)&lt;/li&gt;
+&lt;li&gt;docs(smoke-tests): mark MCP CI wiring as proposed in meshery-extensions-packages#781 @pontusringblom (#6522)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @pontusringblom&lt;/p&gt;</description></item><item><title>v1.0.375</title><link>/cloud/reference/releases/v1.0.375/</link><pubDate>Sat, 21 Nov 2026 00:53:39 +0000</pubDate><guid>/cloud/reference/releases/v1.0.375/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(oauth): refuse redirect URIs on the platform&amp;rsquo;s own domains @leecalcote (#6517)&lt;/li&gt;
+&lt;li&gt;test: add read-only hosted MCP post-deploy smoke tests @miacycle (#6516)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @miacycle&lt;/p&gt;</description></item><item><title>v1.0.374</title><link>/cloud/reference/releases/v1.0.374/</link><pubDate>Fri, 20 Nov 2026 23:04:48 +0000</pubDate><guid>/cloud/reference/releases/v1.0.374/</guid><description>&lt;ul&gt;
+&lt;li&gt;docs(deploy): validate the saved CNI binding inside the fail-fast block @yi-nuo426 (#6515)&lt;/li&gt;
+&lt;li&gt;[mcp] Make hosted tool descriptions accurate and clearly read-only @leecalcote (#6514)&lt;/li&gt;
+&lt;li&gt;docs: retire the in-repo passkeys user guide in favour of the published docs @yi-nuo426 (#6513)&lt;/li&gt;
+&lt;li&gt;fix(deploy): scrape only MinIO&amp;rsquo;s S3 Service and commit Loki&amp;rsquo;s live config @hortison (#6499)&lt;/li&gt;
+&lt;li&gt;fix(install): keep Kratos secrets out of config and logs, and separate them per environment @hortison (#6500)&lt;/li&gt;
+&lt;li&gt;feat(connections): accept youtube, tiktok, instagram and facebook destination connections @miacycle (#6510)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hortison, @leecalcote, @miacycle, @simihablo, @winkletinkle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.373</title><link>/cloud/reference/releases/v1.0.373/</link><pubDate>Fri, 20 Nov 2026 21:07:21 +0000</pubDate><guid>/cloud/reference/releases/v1.0.373/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat: public marketing form intake and preference pages @leecalcote (#6475)&lt;/li&gt;
+&lt;li&gt;fix(auth): passkey form test regressions unblocking #6475 @leecalcote (#6506)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote&lt;/p&gt;</description></item><item><title>v1.0.372</title><link>/cloud/reference/releases/v1.0.372/</link><pubDate>Fri, 20 Nov 2026 19:40:02 +0000</pubDate><guid>/cloud/reference/releases/v1.0.372/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(auth): resolve a first OAuth sign-up&amp;rsquo;s token subject to its users.id @yi-nuo426 (#6507)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote, @miacycle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.371</title><link>/cloud/reference/releases/v1.0.371/</link><pubDate>Fri, 20 Nov 2026 17:13:36 +0000</pubDate><guid>/cloud/reference/releases/v1.0.371/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(oauth): support RFC 7592 client configuration endpoint for dynamically registered clients @leecalcote (#6504)&lt;/li&gt;
+&lt;li&gt;feat(server): serve tenant-host OAuth discovery with a host-root issuer and neutral endpoint paths @hortison (#6502)&lt;/li&gt;
+&lt;li&gt;feat(skills): add cluster-diagnostics skill for staging, production and local @hortison (#6493)&lt;/li&gt;
+&lt;li&gt;feat: tag-triggered marketing journey runner @leecalcote (#6473)&lt;/li&gt;
+&lt;li&gt;ci: run every workflow job on self-hosted staging runners @yi-nuo426 (#6485)&lt;/li&gt;
+&lt;li&gt;fix(deploy): quote githubappid so Helm renders GITHUB_APP_ID as an integer string @yi-nuo426 (#6482)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-features" class="heading-link"&gt;
+ 🚀 Features
+ &lt;a href="#-features" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Support passkeys for secure user sign-in using Ory Kratos @suttonskate (#6483)&lt;/li&gt;
+&lt;li&gt;Upgrade Kratos and Hydra Helm charts to 0.64.0 (app v26.2.0) @suttonskate (#6480)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@cursoragent, @hortison, @jijillery, @leecalcote, @meshery-ci, @pontusringblom, @suttonskate and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.370</title><link>/cloud/reference/releases/v1.0.370/</link><pubDate>Wed, 18 Nov 2026 23:05:14 +0000</pubDate><guid>/cloud/reference/releases/v1.0.370/</guid><description>&lt;ul&gt;
+&lt;li&gt;chore: seed hosted MCP permission keys @leecalcote (#6458)&lt;/li&gt;
+&lt;li&gt;feat: first-party marketing list behind the Make.com webhooks @leecalcote (#6472)&lt;/li&gt;
+&lt;li&gt;docs: archive scrubbed Mailchimp research with the design @leecalcote (#6471)&lt;/li&gt;
+&lt;li&gt;docs: design leaving Mailchimp without waiting on SES @leecalcote (#6470)&lt;/li&gt;
+&lt;li&gt;feat(kudos): add GitHub identity resolver and unique-giver counting @Maanvi212006 (#6469)&lt;/li&gt;
+&lt;li&gt;feat: add kudos events table and ingestion endpoint (Track 5) @Maanvi212006 (#6468)&lt;/li&gt;
+&lt;li&gt;feat: remap a design&amp;rsquo;s GitHub source and pin source reads to a commit @jijillery (#6240)&lt;/li&gt;
+&lt;li&gt;ci: give meshery-cloud runners a third of the ci-runners quota @yi-nuo426 (#6467)&lt;/li&gt;
+&lt;li&gt;ci: run CI jobs on self-hosted staging runners @yi-nuo426 (#6463)&lt;/li&gt;
+&lt;li&gt;feat(events): serve markAllEventsRead behind a Change Event Read Status key @leecalcote (#6460)&lt;/li&gt;
+&lt;li&gt;chore(db): refresh cloud-schema.sql from production @leecalcote (#6456)&lt;/li&gt;
+&lt;li&gt;fix(events): scope event deletes and status writes to the caller @leecalcote (#6459)&lt;/li&gt;
+&lt;li&gt;test(schemas): scan the pinned schemas module for external $refs @leecalcote (#6455)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@Maanvi212006, @cursor[bot], @cursoragent, @fitzergerald, @jijillery, @leecalcote, @michaelvance092 and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.369</title><link>/cloud/reference/releases/v1.0.369/</link><pubDate>Mon, 16 Nov 2026 21:49:29 +0000</pubDate><guid>/cloud/reference/releases/v1.0.369/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(mcp): honor the external gateway relay marker on /mcp @yi-nuo426 (#6454)&lt;/li&gt;
+&lt;li&gt;chore: bump @meshery/schemas to v1.3.118 @leecalcote (#6451)&lt;/li&gt;
+&lt;li&gt;fix(ui): never send X-Current-Orgid: undefined from cloudApi @leecalcote (#6449)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote, @pontusringblom, @ritzorama and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.368</title><link>/cloud/reference/releases/v1.0.368/</link><pubDate>Fri, 13 Nov 2026 07:45:00 +0000</pubDate><guid>/cloud/reference/releases/v1.0.368/</guid><description>&lt;h2 id="-cloud-ui" class="heading-link"&gt;
+ 🖥 Cloud UI
+ &lt;a href="#-cloud-ui" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(ui): stop GitHub reconfigure wizard update loop @yi-nuo426 (#6448)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="-bug-fixes" class="heading-link"&gt;
+ 🐛 Bug Fixes
+ &lt;a href="#-bug-fixes" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(ui): stop GitHub reconfigure wizard update loop @yi-nuo426 (#6448)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.367</title><link>/cloud/reference/releases/v1.0.367/</link><pubDate>Wed, 11 Nov 2026 16:05:57 +0000</pubDate><guid>/cloud/reference/releases/v1.0.367/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): add OAuth dynamic client registration with redirect policy and consent page @yi-nuo426 (#6402)&lt;/li&gt;
+&lt;li&gt;Add listSchedules and getScheduleById to the hosted MCP catalog @marblom007 (#6446)&lt;/li&gt;
+&lt;li&gt;fix(internal-site): sparse-checkout docs/ so the Hugo deploy has content @yi-nuo426 (#6445)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote, @marblom007 and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.366</title><link>/cloud/reference/releases/v1.0.366/</link><pubDate>Mon, 09 Nov 2026 20:40:23 +0000</pubDate><guid>/cloud/reference/releases/v1.0.366/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): serve the owner&amp;rsquo;s public display name on the event feed @leecalcote (#6443)&lt;/li&gt;
+&lt;li&gt;fix(internal-site): brand navbar as Layer5 | Internal Docs @leecalcote (#6441)&lt;/li&gt;
+&lt;li&gt;fix(ingress): keep Hydra JWKS on custom-domain /hydra/.well-known/jwks.json @leecalcote (#6439)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@alexquincy, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.365</title><link>/cloud/reference/releases/v1.0.365/</link><pubDate>Mon, 09 Nov 2026 11:54:47 +0000</pubDate><guid>/cloud/reference/releases/v1.0.365/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(oauth): serve custom-domain AS metadata on the tenant host and let DCR grant openid @leecalcote (#6438)&lt;/li&gt;
+&lt;li&gt;feat(server): allow partner website origins on the public event feed CORS @leecalcote (#6434)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@fitzergerald, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.364</title><link>/cloud/reference/releases/v1.0.364/</link><pubDate>Mon, 09 Nov 2026 10:25:21 +0000</pubDate><guid>/cloud/reference/releases/v1.0.364/</guid><description>&lt;h2 id="-features" class="heading-link"&gt;
+ 🚀 Features
+ &lt;a href="#-features" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;feat(oauth): custom-domain MCP metadata, per-domain trusted MCP audiences, and DCR enabled (release B) @leecalcote (#6432)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.363</title><link>/cloud/reference/releases/v1.0.363/</link><pubDate>Mon, 09 Nov 2026 08:03:09 +0000</pubDate><guid>/cloud/reference/releases/v1.0.363/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): serve the public event feed and record event visibility @leecalcote (#6428)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@fitzergerald, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.362</title><link>/cloud/reference/releases/v1.0.362/</link><pubDate>Mon, 09 Nov 2026 06:49:00 +0000</pubDate><guid>/cloud/reference/releases/v1.0.362/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(oauth): serve hosted MCP over OAuth with RFC 8414 discovery and Streamable HTTP /mcp @leecalcote (#6424)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.361</title><link>/cloud/reference/releases/v1.0.361/</link><pubDate>Mon, 09 Nov 2026 05:31:29 +0000</pubDate><guid>/cloud/reference/releases/v1.0.361/</guid><description>&lt;ul&gt;
+&lt;li&gt;docs: correct the archived user-consolidation CLI record @leecalcote (#6421)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@leecalcote&lt;/p&gt;</description></item><item><title>v1.0.360</title><link>/cloud/reference/releases/v1.0.360/</link><pubDate>Sat, 07 Nov 2026 02:17:50 +0000</pubDate><guid>/cloud/reference/releases/v1.0.360/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(events): correlate createEvent occurrences by correlationKey and show structured error details @leecalcote (#6427)&lt;/li&gt;
+&lt;li&gt;fix(desktop): scope deregistration to the session organization @leecalcote (#6426)&lt;/li&gt;
+&lt;li&gt;docs: consolidate internal-site content into docs/ publication @leecalcote (#6419)&lt;/li&gt;
+&lt;li&gt;chore: remove one-time user consolidation CLIs @leecalcote (#6420)&lt;/li&gt;
+&lt;li&gt;fix(internal-site): widen trusted IPv6 bypass to the home /64 @alexquincy (#6418)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@CodeAhmedJamil, @Copilot, @alexquincy, @fitzergerald, @hortison, @leecalcote, @marblom007 and @meshery-ci&lt;/p&gt;</description></item><item><title>v1.0.359</title><link>/cloud/reference/releases/v1.0.359/</link><pubDate>Thu, 05 Nov 2026 14:24:47 +0000</pubDate><guid>/cloud/reference/releases/v1.0.359/</guid><description>&lt;h2 id="whats-changed" class="heading-link"&gt;
+ What&amp;rsquo;s Changed
+ &lt;a href="#whats-changed" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;feat(handlers): auto-assign Blowhorn Free to tenant organizations by @CodeAhmedJamil in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6417"&gt;https://github.com/layer5io/meshery-cloud/pull/6417&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href="https://github.com/layer5io/meshery-cloud/compare/v1.0.358...v1.0.359"&gt;https://github.com/layer5io/meshery-cloud/compare/v1.0.358...v1.0.359&lt;/a&gt;&lt;/p&gt;</description></item><item><title>v1.0.357</title><link>/cloud/reference/releases/v1.0.357/</link><pubDate>Thu, 05 Nov 2026 07:56:37 +0000</pubDate><guid>/cloud/reference/releases/v1.0.357/</guid><description>&lt;ul&gt;
+&lt;li&gt;fix(orgs): fall back empty child logo slots to parent (#6410) @leecalcote (#6414)&lt;/li&gt;
+&lt;li&gt;feat(internal-site): let trusted networks reach internal.layer5.io without signing in @jamieplu (#6415)&lt;/li&gt;
+&lt;li&gt;feat(internal-site): add internal.layer5.io behind Cloudflare Access @yi-nuo426 (#6413)&lt;/li&gt;
+&lt;li&gt;ci(ui): run the custom-domain cell-count resolver with tsx @leecalcote (#6406)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@hortison, @jamieplu, @leecalcote, @ritzorama and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.356</title><link>/cloud/reference/releases/v1.0.356/</link><pubDate>Wed, 04 Nov 2026 21:02:44 +0000</pubDate><guid>/cloud/reference/releases/v1.0.356/</guid><description>&lt;ul&gt;
+&lt;li&gt;No changes&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@meshery-ci&lt;/p&gt;</description></item><item><title>v1.0.355</title><link>/cloud/reference/releases/v1.0.355/</link><pubDate>Tue, 03 Nov 2026 08:56:21 +0000</pubDate><guid>/cloud/reference/releases/v1.0.355/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(install): enable the Hydra token hook to enforce the 90-day third-party grant cap @yi-nuo426 (#6400)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.354</title><link>/cloud/reference/releases/v1.0.354/</link><pubDate>Tue, 03 Nov 2026 07:32:14 +0000</pubDate><guid>/cloud/reference/releases/v1.0.354/</guid><description>&lt;ul&gt;
+&lt;li&gt;feat(server): bind OAuth tokens to their resource (RFC 8707) and set the third-party refresh-token policy @yi-nuo426 (#6398)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@meshery-ci and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.353</title><link>/cloud/reference/releases/v1.0.353/</link><pubDate>Mon, 02 Nov 2026 18:40:49 +0000</pubDate><guid>/cloud/reference/releases/v1.0.353/</guid><description>&lt;h2 id="whats-changed" class="heading-link"&gt;
+ What&amp;rsquo;s Changed
+ &lt;a href="#whats-changed" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(ui): build and test on TypeScript 7 without baseUrl by @yi-nuo426 in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6389"&gt;https://github.com/layer5io/meshery-cloud/pull/6389&lt;/a&gt; (fixes #6388)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This fixes the TS5102 baseUrl production build failure seen on v1.0.352. It also carries the Dependabot bumps released in v1.0.352 (#6375, #6374, #6373, #6371, #6372, #6376).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href="https://github.com/layer5io/meshery-cloud/compare/v1.0.352...v1.0.353"&gt;https://github.com/layer5io/meshery-cloud/compare/v1.0.352...v1.0.353&lt;/a&gt;&lt;/p&gt;</description></item><item><title>v1.0.352</title><link>/cloud/reference/releases/v1.0.352/</link><pubDate>Mon, 02 Nov 2026 17:20:22 +0000</pubDate><guid>/cloud/reference/releases/v1.0.352/</guid><description>&lt;h2 id="-dependencies" class="heading-link"&gt;
+ ⬆️ Dependencies
+ &lt;a href="#-dependencies" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;details&gt;
+&lt;summary&gt;6 changes&lt;/summary&gt;
+&lt;ul&gt;
+&lt;li&gt;chore(deps): bump golang.org/x/text from 0.42.0 to 0.43.0 @dependabot (#6375)&lt;/li&gt;
+&lt;li&gt;chore(deps): bump golang.org/x/sync from 0.23.0 to 0.24.0 @dependabot (#6374)&lt;/li&gt;
+&lt;li&gt;chore(deps): bump @casl/react from 7.0.1 to 7.1.0 in /ui @dependabot (#6373)&lt;/li&gt;
+&lt;li&gt;chore(deps): bump @stripe/react-stripe-js from 6.12.0 to 7.0.1 in /ui @dependabot (#6371)&lt;/li&gt;
+&lt;li&gt;chore(deps): bump github.com/oapi-codegen/runtime from 1.7.0 to 1.8.0 @dependabot (#6372)&lt;/li&gt;
+&lt;li&gt;chore(deps): bump react-dom from 19.3.0 to 19.3.1 in /ui @dependabot (#6376)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@dependabot, @dependabot[bot] and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.351</title><link>/cloud/reference/releases/v1.0.351/</link><pubDate>Mon, 02 Nov 2026 17:02:23 +0000</pubDate><guid>/cloud/reference/releases/v1.0.351/</guid><description>&lt;h2 id="-dependencies" class="heading-link"&gt;
+ ⬆️ Dependencies
+ &lt;a href="#-dependencies" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;chore(deps): bump golang.org/x/time from 0.15.0 to 0.16.0 @dependabot (#6378)&lt;/li&gt;
+&lt;li&gt;chore(deps-dev): bump typescript from 6.0.3 to 7.0.2 in /ui @dependabot (#6379)&lt;/li&gt;
+&lt;li&gt;chore(deps-dev): bump prettier from 3.9.9 to 3.9.10 in /ui @dependabot (#6370)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id="-contributors" class="heading-link"&gt;
+ 👨🏽‍💻 Contributors
+ &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h3&gt;
+&lt;p&gt;Thank you to our contributors for making this release possible:
+@dependabot, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.304</title><link>/cloud/reference/releases/v1.0.304/</link><pubDate>Tue, 20 Oct 2026 08:02:18 +0000</pubDate><guid>/cloud/reference/releases/v1.0.304/</guid><description>&lt;ul&gt;
 &lt;li&gt;feat(server): add profile environment purpose @leecalcote (#6272)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -396,7 +1086,7 @@
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @NSTKrishna and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.269</title><link>/cloud/reference/releases/v1.0.269/</link><pubDate>Fri, 25 Sep 2026 02:50:22 +0000</pubDate><guid>/cloud/reference/releases/v1.0.269/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(server): stop users from awarding themselves badges @leecalcote (#6124)&lt;/li&gt;
-&lt;li&gt;docs(ux): Canvas-first GitHub onboarding — Cloud follow-on pointer @leecalcote (#6115)&lt;/li&gt;
+&lt;li&gt;docs(ux): Canvas-first GitHub onboarding - Cloud follow-on pointer @leecalcote (#6115)&lt;/li&gt;
 &lt;li&gt;feat(ui): migrate dashboard to Sistent DashboardLayout and WidgetPicker @NSTKrishna (#5992)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -953,7 +1643,7 @@
 @hortison, @jijillery and @westcalcote&lt;/p&gt;</description></item><item><title>v1.0.218</title><link>/cloud/reference/releases/v1.0.218/</link><pubDate>Mon, 03 Aug 2026 06:15:25 +0000</pubDate><guid>/cloud/reference/releases/v1.0.218/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(roles): let a Provider Admin list organization and team roles @jijillery (#5847)&lt;/li&gt;
 &lt;li&gt;[UI] Wire allure-playwright e2e reporter so the Layer5 Cloud QA report can repopulate @fitzergerald (#5846)&lt;/li&gt;
-&lt;li&gt;chore: track shared Claude Code hook registrations and harden the guards @jijillery (#5830)&lt;/li&gt;
+&lt;li&gt;chore: track shared coding agent hook registrations and harden the guards @jijillery (#5830)&lt;/li&gt;
 &lt;li&gt;chore(skills): fix iterate-pr feedback fetcher and bump vendored skill to 2.3.1 @jijillery (#5827)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -1499,7 +2189,7 @@
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @hortison, @leecalcote, @pontusringblom and @ritzorama&lt;/p&gt;</description></item><item><title>v1.0.171</title><link>/cloud/reference/releases/v1.0.171/</link><pubDate>Sat, 04 Jul 2026 20:05:02 +0000</pubDate><guid>/cloud/reference/releases/v1.0.171/</guid><description>&lt;ul&gt;
 &lt;li&gt;swap staging-cloud name @miacycle (#5656)&lt;/li&gt;
-&lt;li&gt;[ci] Fix meshery-qa-planner skill symlink (breaks claude-review on all PRs) @leecalcote (#5655)&lt;/li&gt;
+&lt;li&gt;[ci] Fix meshery-qa-planner skill symlink (breaks the automated review workflow on all PRs) @leecalcote (#5655)&lt;/li&gt;
 &lt;li&gt;docs: progressive-disclosure refactor of AGENTS.md; align ecosystem engineering directives @leecalcote (#5644)&lt;/li&gt;
 &lt;li&gt;[docs] Add multi-email-per-account gap to fragmentation plan @leecalcote (#5642)&lt;/li&gt;
 &lt;/ul&gt;
@@ -1514,11 +2204,11 @@
 &lt;li&gt;[UI] Update Account Link Cards Layout @NSTKrishna (#5641)&lt;/li&gt;
 &lt;li&gt;Fix: Prevent role-fetching crashes from interfering with password resets @NSTKrishna (#5635)&lt;/li&gt;
 &lt;li&gt;refactor(filters): migrate off homegrown UniversalFilter onto Sistent @alexquincy (#5638)&lt;/li&gt;
-&lt;li&gt;Add claude GitHub actions 1783029322939 @ritzorama (#5639)&lt;/li&gt;
+&lt;li&gt;Add assistant GitHub actions 1783029322939 @ritzorama (#5639)&lt;/li&gt;
 &lt;li&gt;[Chore]: Update to Sistent v0.21.30 @l5io (#5633)&lt;/li&gt;
 &lt;li&gt;[UI] Fix stretched background layout on Account Profile link @NSTKrishna (#5636)&lt;/li&gt;
-&lt;li&gt;[UI] Migrate data-table filters to the shared @sistent/sistent UniversalFilter @claude (#5634)&lt;/li&gt;
-&lt;li&gt;[UI] Use the shared UniversalFilter for the catalog leaderboard @claude (#5632)&lt;/li&gt;
+&lt;li&gt;[UI] Migrate data-table filters to the shared @sistent/sistent UniversalFilter (#5634)&lt;/li&gt;
+&lt;li&gt;[UI] Use the shared UniversalFilter for the catalog leaderboard (#5632)&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h2 id="-dependencies" class="heading-link"&gt;
@@ -1536,10 +2226,10 @@
  &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
-@NSTKrishna, @alexquincy, @arjunmehta-git, @claude, @dependabot, @l5io, @leecalcote and @ritzorama&lt;/p&gt;</description></item><item><title>v1.0.169</title><link>/cloud/reference/releases/v1.0.169/</link><pubDate>Thu, 02 Jul 2026 15:26:06 +0000</pubDate><guid>/cloud/reference/releases/v1.0.169/</guid><description>&lt;ul&gt;
+@NSTKrishna, @alexquincy, @arjunmehta-git, @dependabot, @l5io, @leecalcote and @ritzorama&lt;/p&gt;</description></item><item><title>v1.0.169</title><link>/cloud/reference/releases/v1.0.169/</link><pubDate>Thu, 02 Jul 2026 15:26:06 +0000</pubDate><guid>/cloud/reference/releases/v1.0.169/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(ui): resolve infinite scroll-reset loop on subscriptions page @rishiraj38 (#5630)&lt;/li&gt;
 &lt;li&gt;Fix Connections modal layout padding and scroll overlap @rishiraj38 (#5631)&lt;/li&gt;
-&lt;li&gt;[UI] Hide author data columns and add leaderboard filter @claude (#5626)&lt;/li&gt;
+&lt;li&gt;[UI] Hide author data columns and add leaderboard filter (#5626)&lt;/li&gt;
 &lt;li&gt;[server] Retire local connection/design/roles models onto @meshery/schemas (plan 3.1 resource group) @leecalcote (#5629)&lt;/li&gt;
 &lt;li&gt;[server/models] Retire local Team onto schemas team.Team (plan 3.1 org group) @leecalcote (#5628)&lt;/li&gt;
 &lt;li&gt;[Server/UI] Consume schemas v1.3.22 pagination envelopes; collapse totalCount dual-reads @leecalcote (#5625)&lt;/li&gt;
@@ -1550,7 +2240,7 @@
  &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
-@claude, @leecalcote and @rishiraj38&lt;/p&gt;</description></item><item><title>v1.0.168</title><link>/cloud/reference/releases/v1.0.168/</link><pubDate>Wed, 01 Jul 2026 23:33:51 +0000</pubDate><guid>/cloud/reference/releases/v1.0.168/</guid><description>&lt;ul&gt;
+@leecalcote and @rishiraj38&lt;/p&gt;</description></item><item><title>v1.0.168</title><link>/cloud/reference/releases/v1.0.168/</link><pubDate>Wed, 01 Jul 2026 23:33:51 +0000</pubDate><guid>/cloud/reference/releases/v1.0.168/</guid><description>&lt;ul&gt;
 &lt;li&gt;Add full and full-release modes for iterate-pr @miacycle (#5623)&lt;/li&gt;
 &lt;li&gt;[Server] Consume schemas team.TeamPayload; retire local model_team_payload.go @leecalcote (#5622)&lt;/li&gt;
 &lt;li&gt;chore(db): refresh cloud-schema.sql from prod (owner-consolidation) + uniformity remediation plan @leecalcote (#5620)&lt;/li&gt;
@@ -1777,7 +2467,7 @@
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @leecalcote and @suttonskate&lt;/p&gt;</description></item><item><title>v1.0.152</title><link>/cloud/reference/releases/v1.0.152/</link><pubDate>Wed, 24 Jun 2026 06:21:05 +0000</pubDate><guid>/cloud/reference/releases/v1.0.152/</guid><description>&lt;ul&gt;
 &lt;li&gt;feat(academy): make At a Glance section content- and context-aware @leecalcote (#5570)&lt;/li&gt;
-&lt;li&gt;docs: refactor CLAUDE.md/AGENTS.md into a progressive-disclosure index @leecalcote (#5569)&lt;/li&gt;
+&lt;li&gt;docs: refactor both agent instruction files (including AGENTS.md) into a progressive-disclosure index @leecalcote (#5569)&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h3 id="-contributors" class="heading-link"&gt;
@@ -1787,7 +2477,7 @@
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.151</title><link>/cloud/reference/releases/v1.0.151/</link><pubDate>Tue, 23 Jun 2026 22:04:07 +0000</pubDate><guid>/cloud/reference/releases/v1.0.151/</guid><description>&lt;ul&gt;
 &lt;li&gt;[Chore]: Update to Sistent v0.21.23 @l5io (#5568)&lt;/li&gt;
-&lt;li&gt;refactor: adopt meshery/schemas#947 — schema-owned membership types + free-form roleNames @leecalcote (#5563)&lt;/li&gt;
+&lt;li&gt;refactor: adopt meshery/schemas#947 - schema-owned membership types + free-form roleNames @leecalcote (#5563)&lt;/li&gt;
 &lt;li&gt;docs(runbook): add \Cutting a Layer5 Cloud Release\ runbook @leecalcote (#5567)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -2017,7 +2707,7 @@
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @jamieplu, @leecalcote and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.130</title><link>/cloud/reference/releases/v1.0.130/</link><pubDate>Fri, 12 Jun 2026 21:22:55 +0000</pubDate><guid>/cloud/reference/releases/v1.0.130/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(ui): show datatable columns by default + consolidate column visibility into a shared hook @leecalcote (#5473)&lt;/li&gt;
-&lt;li&gt;docs(authz): key-based authorization refactor — assessment &amp;amp; design @leecalcote (#5472)&lt;/li&gt;
+&lt;li&gt;docs(authz): key-based authorization refactor - assessment &amp;amp; design @leecalcote (#5472)&lt;/li&gt;
 &lt;li&gt;Complete entitlement functionality: feature seeding and features API @leecalcote (#5471)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -2109,8 +2799,8 @@
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @leecalcote, @ritzorama and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.121</title><link>/cloud/reference/releases/v1.0.121/</link><pubDate>Sat, 06 Jun 2026 00:35:59 +0000</pubDate><guid>/cloud/reference/releases/v1.0.121/</guid><description>&lt;ul&gt;
 &lt;li&gt;feat(auth): org button colors, per-org legal/support links, and carousel toggle @leecalcote (#5434)&lt;/li&gt;
-&lt;li&gt;fix(ui): restore make ui-build — import InfoOutlinedIcon directly from sistent 0.21.19 @leecalcote (#5453)&lt;/li&gt;
-&lt;li&gt;fix(ui): restore InfoOutlinedIcon import — unbreak &lt;code&gt;make ui-build&lt;/code&gt; on master @leecalcote (#5452)&lt;/li&gt;
+&lt;li&gt;fix(ui): restore make ui-build - import InfoOutlinedIcon directly from sistent 0.21.19 @leecalcote (#5453)&lt;/li&gt;
+&lt;li&gt;fix(ui): restore InfoOutlinedIcon import - unbreak &lt;code&gt;make ui-build&lt;/code&gt; on master @leecalcote (#5452)&lt;/li&gt;
 &lt;li&gt;fix(server): restore &lt;code&gt;go test ./server/...&lt;/code&gt; under the go 1.26.4 toolchain @leecalcote (#5451)&lt;/li&gt;
 &lt;li&gt;fix(ci): re-run schema-origin guard on label changes @leecalcote (#5450)&lt;/li&gt;
 &lt;li&gt;fix(catalog): stop catalog &amp;amp; my-designs filter sync from perpetually scrolling to top @leecalcote (#5449)&lt;/li&gt;
@@ -2122,7 +2812,7 @@
  &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
-@CodeAhmedJamil, @claude, @fitzergerald, @leecalcote, @marblom007 and @miacycle&lt;/p&gt;</description></item><item><title>v1.0.120</title><link>/cloud/reference/releases/v1.0.120/</link><pubDate>Fri, 05 Jun 2026 18:08:42 +0000</pubDate><guid>/cloud/reference/releases/v1.0.120/</guid><description>&lt;ul&gt;
+@CodeAhmedJamil, @fitzergerald, @leecalcote, @marblom007 and @miacycle&lt;/p&gt;</description></item><item><title>v1.0.120</title><link>/cloud/reference/releases/v1.0.120/</link><pubDate>Fri, 05 Jun 2026 18:08:42 +0000</pubDate><guid>/cloud/reference/releases/v1.0.120/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(catalog): stop leaderboard datatable looping router.push and scrolling to top @leecalcote (#5447)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -2202,7 +2892,7 @@
  &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
-@claude, @leecalcote and @ritzorama&lt;/p&gt;</description></item><item><title>v1.0.113</title><link>/cloud/reference/releases/v1.0.113/</link><pubDate>Tue, 02 Jun 2026 16:37:35 +0000</pubDate><guid>/cloud/reference/releases/v1.0.113/</guid><description>&lt;ul&gt;
+@leecalcote and @ritzorama&lt;/p&gt;</description></item><item><title>v1.0.113</title><link>/cloud/reference/releases/v1.0.113/</link><pubDate>Tue, 02 Jun 2026 16:37:35 +0000</pubDate><guid>/cloud/reference/releases/v1.0.113/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(auth): keep recovery/verification flows on the org&amp;rsquo;s custom domain + friendly error redirect @leecalcote (#5432)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -2556,16 +3246,16 @@
  &lt;a href="#-contributors" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
-@claude, @hortison, @l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.80</title><link>/cloud/reference/releases/v1.0.80/</link><pubDate>Thu, 21 May 2026 01:47:11 +0000</pubDate><guid>/cloud/reference/releases/v1.0.80/</guid><description>&lt;ul&gt;
+@hortison, @l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.80</title><link>/cloud/reference/releases/v1.0.80/</link><pubDate>Thu, 21 May 2026 01:47:11 +0000</pubDate><guid>/cloud/reference/releases/v1.0.80/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(ui/academy): guard window access in AcademyProvider for SSR @hortison (#5345)&lt;/li&gt;
-&lt;li&gt;claude/fix test typescript errors @hortison (#5344)&lt;/li&gt;
-&lt;li&gt;claude/fix test typescript errors @hortison (#5343)&lt;/li&gt;
+&lt;li&gt;fix test typescript errors @hortison (#5344)&lt;/li&gt;
+&lt;li&gt;fix test typescript errors @hortison (#5343)&lt;/li&gt;
 &lt;li&gt;fix: pass empty object to useGetCatalogContentClassesQuery in catalog requests @hortison (#5341)&lt;/li&gt;
 &lt;li&gt;fix(security): close IDOR on /api/integrations/credentials @hortison (#5329)&lt;/li&gt;
 &lt;li&gt;fix: remove blue focus outline from MUI v9 modal dialogs @hortison (#5339)&lt;/li&gt;
 &lt;li&gt;fix(ui): bump @sistent/sistent to v0.21.13 (hydration fix) + wire Identity Providers nav entry @hortison (#5338)&lt;/li&gt;
 &lt;li&gt;[UI] Fix TypeScript build errors @hortison (#5340)&lt;/li&gt;
-&lt;li&gt;fix(ui): move Identity Providers admin page out of [orgId] dynamic segment — fixes 404 in production @hortison (#5335)&lt;/li&gt;
+&lt;li&gt;fix(ui): move Identity Providers admin page out of [orgId] dynamic segment - fixes 404 in production @hortison (#5335)&lt;/li&gt;
 &lt;li&gt;fix(ui): repair the six failing Jest suites surfaced in CI @hortison (#5323)&lt;/li&gt;
 &lt;li&gt;fix(ui/nav-menu): restore sistent NavigationNavbar (icon spacing + showOnWeb) @hortison (#5327)&lt;/li&gt;
 &lt;li&gt;fix(seed): correct &amp;rsquo;enterpice&amp;rsquo; typo to &amp;rsquo;enterprise&amp;rsquo; in test plan seed data @hortison (#5328)&lt;/li&gt;
@@ -2577,16 +3267,16 @@
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @hortison, @l5io, @leecalcote and @meshery-ci&lt;/p&gt;</description></item><item><title>v1.0.79</title><link>/cloud/reference/releases/v1.0.79/</link><pubDate>Wed, 20 May 2026 21:26:23 +0000</pubDate><guid>/cloud/reference/releases/v1.0.79/</guid><description>&lt;ul&gt;
-&lt;li&gt;fix(auth): drop return_to=&amp;lt;pagePath&amp;gt; from /api/auth/flow/init — unblocks login spinner @hortison (#5326)&lt;/li&gt;
+&lt;li&gt;fix(auth): drop return_to=&amp;lt;pagePath&amp;gt; from /api/auth/flow/init - unblocks login spinner @hortison (#5326)&lt;/li&gt;
 &lt;li&gt;fix(dev): export HYDRA_ADMIN_PROXY_PORT under &lt;code&gt;make ui-server-local&lt;/code&gt;; add host-gateway to kratos container @hortison (#5324)&lt;/li&gt;
-&lt;li&gt;docs+config: follow-up to PR #5319 — local-dev Hydra-admin proxy docs + Linux extra_hosts @hortison (#5320)&lt;/li&gt;
+&lt;li&gt;docs+config: follow-up to PR #5319 - local-dev Hydra-admin proxy docs + Linux extra_hosts @hortison (#5320)&lt;/li&gt;
 &lt;li&gt;feat(custom-domain-auth/W2-followup): Kratos identity upsert link + email-changed cases @hortison (#5317)&lt;/li&gt;
 &lt;li&gt;docs(custom-domain-auth/W8-followup): re-apply dropped README + provider-init + architecture + auth-flows appends + TP-003 60-row CDA expansion @hortison (#5316)&lt;/li&gt;
-&lt;li&gt;fix(dev): add oauth2_provider.url to development kratos.yml — unblocks local login @hortison (#5319)&lt;/li&gt;
+&lt;li&gt;fix(dev): add oauth2_provider.url to development kratos.yml - unblocks local login @hortison (#5319)&lt;/li&gt;
 &lt;li&gt;fix: restore server build and Go tests @hortison (#5318)&lt;/li&gt;
 &lt;li&gt;fix(ui): remove duplicate spread in next.config.js experimental block @hortison (#5314)&lt;/li&gt;
 &lt;li&gt;chore(ui): remove deprecated inflight transitive dependency @hortison (#5315)&lt;/li&gt;
-&lt;li&gt;feat(custom-domain-auth): R2 — per-org BYOC OIDC, Hydra fronting, Kratos return-URL guard, IdP admin UI @hortison (#5310)&lt;/li&gt;
+&lt;li&gt;feat(custom-domain-auth): R2 - per-org BYOC OIDC, Hydra fronting, Kratos return-URL guard, IdP admin UI @hortison (#5310)&lt;/li&gt;
 &lt;li&gt;feat(custom-domain-auth/W2): Cloud-native OIDC handlers + state HMAC + fallback chain @hortison (#5309)&lt;/li&gt;
 &lt;li&gt;docs(custom-domain-auth/W8): customer-facing setup, runbooks, and existing-doc extensions @hortison (#5300)&lt;/li&gt;
 &lt;li&gt;feat(custom-domain-auth/W6): IdP admin panel + provider-aware sign-in button + branding @hortison (#5308)&lt;/li&gt;
@@ -2828,7 +3518,7 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href="https://github.com/layer5io/meshery-cloud/compare/v1.0.59...v1.0.60"&gt;https://github.com/layer5io/meshery-cloud/compare/v1.0.59...v1.0.60&lt;/a&gt;&lt;/p&gt;</description></item><item><title>v1.0.59</title><link>/cloud/reference/releases/v1.0.59/</link><pubDate>Wed, 06 May 2026 22:21:37 +0000</pubDate><guid>/cloud/reference/releases/v1.0.59/</guid><description>&lt;ul&gt;
 &lt;li&gt;fix(auth): proxy Kratos through cloud server; never browser→Kratos direct @leecalcote (#5224)&lt;/li&gt;
-&lt;li&gt;fix(jsonb): notification_preferences Phase C — drop legacy fallback @arjunmehta-git (#5225)&lt;/li&gt;
+&lt;li&gt;fix(jsonb): notification_preferences Phase C - drop legacy fallback @arjunmehta-git (#5225)&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h3 id="-contributors" class="heading-link"&gt;
@@ -2853,13 +3543,13 @@
 &lt;li&gt;feat(hydra): rotate JWKs with overlap; flag drifted CNPG DSN @jamieplu (#5075)&lt;/li&gt;
 &lt;li&gt;fix(build): thread KRATOS_BROWSER_URL through the Docker build pipeline @leecalcote (#5218)&lt;/li&gt;
 &lt;li&gt;fix(test): make TestHandleRegister_WithFlowIDServesReactPage hermetic @arjunmehta-git (#5217)&lt;/li&gt;
-&lt;li&gt;fix(jsonb): notification_preferences Phase B — backfill migration @arjunmehta-git (#5216)&lt;/li&gt;
+&lt;li&gt;fix(jsonb): notification_preferences Phase B - backfill migration @arjunmehta-git (#5216)&lt;/li&gt;
 &lt;li&gt;[Chore]: Update to Sistent v0.21.4 @l5io (#5213)&lt;/li&gt;
-&lt;li&gt;fix: complete RJSF form schema migration — remove last eslint-disable blocks (closes #866) @leecalcote (#5215)&lt;/li&gt;
+&lt;li&gt;fix: complete RJSF form schema migration - remove last eslint-disable blocks (closes #866) @leecalcote (#5215)&lt;/li&gt;
 &lt;li&gt;fix: migrate RJSF form schema imports from @sistent/sistent to @meshery/schemas @leecalcote (#5214)&lt;/li&gt;
 &lt;li&gt;feat(auth): migrate Kratos auth pages from Go HTML templates to React/Next.js @leecalcote (#5208)&lt;/li&gt;
 &lt;li&gt;fix(jsonb): retire dual-read fallbacks for connections + catalog_data + github metadata (Phase C) @leecalcote (#5211)&lt;/li&gt;
-&lt;li&gt;fix(jsonb): notification_preferences Phase A — canonical writer + dual-read @leecalcote (#5212)&lt;/li&gt;
+&lt;li&gt;fix(jsonb): notification_preferences Phase A - canonical writer + dual-read @leecalcote (#5212)&lt;/li&gt;
 &lt;li&gt;fix(teams): flip teams.metadata.member_addition to canonical camelCase @leecalcote (#5200)&lt;/li&gt;
 &lt;li&gt;fix(subscriptions): canonical planId query param + drop dead UI args @leecalcote (#5209)&lt;/li&gt;
 &lt;li&gt;fix(github-webhook): register signature-verified handler on /api/integrations/github/webhook @ritzorama (#5187)&lt;/li&gt;
@@ -3074,7 +3764,7 @@
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @Rajesh-Nagarajan-11, @l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.39</title><link>/cloud/reference/releases/v1.0.39/</link><pubDate>Wed, 29 Apr 2026 12:45:36 +0000</pubDate><guid>/cloud/reference/releases/v1.0.39/</guid><description>&lt;ul&gt;
-&lt;li&gt;fix(handlers,dao): second-wave ORDER BY audit — 8 latent defects (audit follow-up to v1.0.37) @leecalcote (#5148)&lt;/li&gt;
+&lt;li&gt;fix(handlers,dao): second-wave ORDER BY audit - 8 latent defects (audit follow-up to v1.0.37) @leecalcote (#5148)&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h3 id="-contributors" class="heading-link"&gt;
@@ -3119,7 +3809,7 @@
 &lt;li&gt;fix(wire-format): flip Role-resource JSON tags to canonical camelCase @leecalcote (#5127)&lt;/li&gt;
 &lt;li&gt;fix(wire-format): flip Event-resource JSON tags to canonical camelCase @leecalcote (#5126)&lt;/li&gt;
 &lt;li&gt;fix(wire-format): use camelCase sort order strings throughout UI @leecalcote (#5122)&lt;/li&gt;
-&lt;li&gt;chore(claude): GitHub MCP server + environment &amp;amp; cross-repo guidance in AGENTS.md @leecalcote (#5125)&lt;/li&gt;
+&lt;li&gt;chore(assistant): GitHub MCP server + environment &amp;amp; cross-repo guidance in AGENTS.md @leecalcote (#5125)&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h3 id="-contributors" class="heading-link"&gt;
@@ -3181,11 +3871,11 @@
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @alexquincy, @l5io, @leecalcote, @miacycle and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.30</title><link>/cloud/reference/releases/v1.0.30/</link><pubDate>Sat, 25 Apr 2026 07:03:53 +0000</pubDate><guid>/cloud/reference/releases/v1.0.30/</guid><description>&lt;ul&gt;
-&lt;li&gt;fix(user-profile): public profile page showed \Invalid Date\ for Joined/Last Active — &lt;code&gt;v1beta2.User&lt;/code&gt; emits camelCase &lt;code&gt;createdAt&lt;/code&gt;/&lt;code&gt;lastLoginTime&lt;/code&gt; but UI read snake_case &lt;code&gt;created_at&lt;/code&gt;/&lt;code&gt;last_login_time&lt;/code&gt;; fix across &lt;code&gt;user-details.js&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
-&lt;li&gt;fix(user-profile): name, avatar, and GitHub link on public profile broken by same cause — &lt;code&gt;firstName&lt;/code&gt;/&lt;code&gt;lastName&lt;/code&gt;/&lt;code&gt;avatarUrl&lt;/code&gt;/&lt;code&gt;userId&lt;/code&gt; now read correctly from &lt;code&gt;v1beta2.User&lt;/code&gt; response @jamieplu (#5115)&lt;/li&gt;
-&lt;li&gt;fix(catalog): catalog card author avatar blank — &lt;code&gt;useGetUserProfileByIdQuery&lt;/code&gt; result accessed as &lt;code&gt;avatar_url&lt;/code&gt;; corrected to &lt;code&gt;avatarUrl&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
-&lt;li&gt;fix(navbar): navbar avatar image missing — &lt;code&gt;useGetUserQuery&lt;/code&gt; result now read as &lt;code&gt;avatarUrl&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
-&lt;li&gt;fix(active-users): active user avatars and list keys broken — &lt;code&gt;userId&lt;/code&gt;/&lt;code&gt;avatarUrl&lt;/code&gt; aligned to &lt;code&gt;v1beta2.User&lt;/code&gt; wire format @jamieplu (#5115)&lt;/li&gt;
+&lt;li&gt;fix(user-profile): public profile page showed \Invalid Date\ for Joined/Last Active - &lt;code&gt;v1beta2.User&lt;/code&gt; emits camelCase &lt;code&gt;createdAt&lt;/code&gt;/&lt;code&gt;lastLoginTime&lt;/code&gt; but UI read snake_case &lt;code&gt;created_at&lt;/code&gt;/&lt;code&gt;last_login_time&lt;/code&gt;; fix across &lt;code&gt;user-details.js&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
+&lt;li&gt;fix(user-profile): name, avatar, and GitHub link on public profile broken by same cause - &lt;code&gt;firstName&lt;/code&gt;/&lt;code&gt;lastName&lt;/code&gt;/&lt;code&gt;avatarUrl&lt;/code&gt;/&lt;code&gt;userId&lt;/code&gt; now read correctly from &lt;code&gt;v1beta2.User&lt;/code&gt; response @jamieplu (#5115)&lt;/li&gt;
+&lt;li&gt;fix(catalog): catalog card author avatar blank - &lt;code&gt;useGetUserProfileByIdQuery&lt;/code&gt; result accessed as &lt;code&gt;avatar_url&lt;/code&gt;; corrected to &lt;code&gt;avatarUrl&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
+&lt;li&gt;fix(navbar): navbar avatar image missing - &lt;code&gt;useGetUserQuery&lt;/code&gt; result now read as &lt;code&gt;avatarUrl&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
+&lt;li&gt;fix(active-users): active user avatars and list keys broken - &lt;code&gt;userId&lt;/code&gt;/&lt;code&gt;avatarUrl&lt;/code&gt; aligned to &lt;code&gt;v1beta2.User&lt;/code&gt; wire format @jamieplu (#5115)&lt;/li&gt;
 &lt;li&gt;fix(user-management): view-user modal read &lt;code&gt;user_id&lt;/code&gt;/&lt;code&gt;avatar_url&lt;/code&gt; from &lt;code&gt;useGetUserProfileByIdQuery&lt;/code&gt; response; corrected to &lt;code&gt;userId&lt;/code&gt;/&lt;code&gt;avatarUrl&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
 &lt;li&gt;fix(account/profile): account profile page read &lt;code&gt;avatar_url&lt;/code&gt;/&lt;code&gt;user_id&lt;/code&gt; from &lt;code&gt;useGetUserQuery&lt;/code&gt; response and displayed blank username field; corrected to &lt;code&gt;avatarUrl&lt;/code&gt;/&lt;code&gt;userId&lt;/code&gt; @jamieplu (#5115)&lt;/li&gt;
 &lt;li&gt;fix(user-profile): skip predicate on &lt;code&gt;useGetUserProfileByIdQuery&lt;/code&gt; used &lt;code&gt;profile?.userId&lt;/code&gt; but query arg is &lt;code&gt;profile?.id&lt;/code&gt;; email-signup users (no &lt;code&gt;userId&lt;/code&gt;) had their profile detail fetch incorrectly skipped @jamieplu (#5115)&lt;/li&gt;
@@ -3199,7 +3889,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @jamieplu, @l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.29</title><link>/cloud/reference/releases/v1.0.29/</link><pubDate>Sat, 25 Apr 2026 06:07:41 +0000</pubDate><guid>/cloud/reference/releases/v1.0.29/</guid><description>&lt;ul&gt;
-&lt;li&gt;fix(catalog): individual pattern detail pages returning 404/undefined — all &lt;code&gt;useGetPatternQuery&lt;/code&gt; call sites passed &lt;code&gt;{ id: cardId }&lt;/code&gt; but &lt;code&gt;@meshery/schemas&lt;/code&gt; v1.2.2 renamed the path param to &lt;code&gt;designId&lt;/code&gt;; fix across catalog, designs, leaderboard details, and requests content-info @jamieplu (#5114)&lt;/li&gt;
+&lt;li&gt;fix(catalog): individual pattern detail pages returning 404/undefined - all &lt;code&gt;useGetPatternQuery&lt;/code&gt; call sites passed &lt;code&gt;{ id: cardId }&lt;/code&gt; but &lt;code&gt;@meshery/schemas&lt;/code&gt; v1.2.2 renamed the path param to &lt;code&gt;designId&lt;/code&gt;; fix across catalog, designs, leaderboard details, and requests content-info @jamieplu (#5114)&lt;/li&gt;
 &lt;li&gt;fix(catalog): &lt;code&gt;deletePattern&lt;/code&gt; mutation arg renamed from &lt;code&gt;id&lt;/code&gt; to &lt;code&gt;designId&lt;/code&gt; per v1.2.2; update hook and Jest interaction tests @jamieplu (#5114)&lt;/li&gt;
 &lt;li&gt;fix(catalog): &lt;code&gt;clonePattern&lt;/code&gt; / &lt;code&gt;cloneFilter&lt;/code&gt; mutation args renamed from &lt;code&gt;id&lt;/code&gt; to &lt;code&gt;designId&lt;/code&gt; / &lt;code&gt;filterId&lt;/code&gt; @jamieplu (#5114)&lt;/li&gt;
 &lt;li&gt;fix(badges): &lt;code&gt;deleteBadgeById&lt;/code&gt; mutation arg renamed from &lt;code&gt;id&lt;/code&gt; to &lt;code&gt;badgeId&lt;/code&gt; per v1.2.2 @jamieplu (#5114)&lt;/li&gt;
@@ -3212,8 +3902,8 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @jamieplu, @l5io and @leecalcote&lt;/p&gt;</description></item><item><title>v1.0.28</title><link>/cloud/reference/releases/v1.0.28/</link><pubDate>Sat, 25 Apr 2026 05:15:57 +0000</pubDate><guid>/cloud/reference/releases/v1.0.28/</guid><description>&lt;ul&gt;
-&lt;li&gt;fix(catalog): crash on /catalog page — sistent v0.20.0 uses camelCase `updatedAt`/`createdAt` but wire tags were still snake_case; flip JSON tags in MesheryPattern, MesheryFilter, MesheryView @jamieplu (#5113)&lt;/li&gt;
-&lt;li&gt;fix(badges): badge images missing on user profiles — all badge UI components read snake_case `image_url` but `Badge` struct emits camelCase `imageUrl`; fix across badges-tab, badge-management-modal, general/badges, dashboard/badges @jamieplu (#5113)&lt;/li&gt;
+&lt;li&gt;fix(catalog): crash on /catalog page - sistent v0.20.0 uses camelCase `updatedAt`/`createdAt` but wire tags were still snake_case; flip JSON tags in MesheryPattern, MesheryFilter, MesheryView @jamieplu (#5113)&lt;/li&gt;
+&lt;li&gt;fix(badges): badge images missing on user profiles - all badge UI components read snake_case `image_url` but `Badge` struct emits camelCase `imageUrl`; fix across badges-tab, badge-management-modal, general/badges, dashboard/badges @jamieplu (#5113)&lt;/li&gt;
 &lt;li&gt;fix(auth): suppress false-positive ERROR logs from `GetUser`/`getTwitterAndLinkedinUserData` for `sql.ErrNoRows` (expected \user not found\ path during `UpsertUser`) @jamieplu (#5113)&lt;/li&gt;
 &lt;li&gt;fix(catalog): align sort option values to camelCase so MUI DataTable sort arrows match renamed columns; add `visibility` to `GetViews` order allowlist and fix pre-existing SQL injection vector in views DAO @jamieplu (#5113)&lt;/li&gt;
 &lt;/ul&gt;
@@ -3244,7 +3934,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @hamza-mohd, @l5io, @leecalcote and @miacycle&lt;/p&gt;</description></item><item><title>v1.0.25</title><link>/cloud/reference/releases/v1.0.25/</link><pubDate>Sat, 25 Apr 2026 01:13:50 +0000</pubDate><guid>/cloud/reference/releases/v1.0.25/</guid><description>&lt;ul&gt;
-&lt;li&gt;fix(db): add 5 count columns to meshery_patterns (production hotfix — canonical contract alignment) @miacycle (#5108)&lt;/li&gt;
+&lt;li&gt;fix(db): add 5 count columns to meshery_patterns (production hotfix - canonical contract alignment) @miacycle (#5108)&lt;/li&gt;
 &lt;li&gt;fix(db): add 9 canonical-conformance columns + retire DAO projection workarounds + tests @miacycle (#5107)&lt;/li&gt;
 &lt;li&gt;fix(handlers): marshal-before-write at every WriteHeader→Encode site @jamieplu (#5105)&lt;/li&gt;
 &lt;li&gt;chore(ui): revert useGetAvailableBadgesQuery({}) workaround @jamieplu (#5104)&lt;/li&gt;
@@ -3287,7 +3977,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @leecalcote, @miacycle, @pontusringblom and @yi-nuo426&lt;/p&gt;</description></item><item><title>v1.0.21</title><link>/cloud/reference/releases/v1.0.21/</link><pubDate>Fri, 24 Apr 2026 18:36:23 +0000</pubDate><guid>/cloud/reference/releases/v1.0.21/</guid><description>&lt;ul&gt;
 &lt;li&gt;[Chore]: Update to Sistent v0.20.0 @l5io (#5096)&lt;/li&gt;
-&lt;li&gt;fix: Phase 2.K cascade — flip deferred 10 wire keys (server + UI) @miacycle (#5095)&lt;/li&gt;
+&lt;li&gt;fix: Phase 2.K cascade - flip deferred 10 wire keys (server + UI) @miacycle (#5095)&lt;/li&gt;
 &lt;li&gt;refactor: use schema UUID aliases @jamieplu (#5078)&lt;/li&gt;
 &lt;li&gt;[Chore]: Update to Sistent v0.19.1 @l5io (#5093)&lt;/li&gt;
 &lt;li&gt;chore(ui): bump @sistent/sistent to v0.19.0 (Phase 2.K) @miacycle (#5094)&lt;/li&gt;
@@ -3303,7 +3993,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;li&gt;chore(deps): bump @meshery/schemas to ^1.1.0 @leecalcote (#5084)&lt;/li&gt;
 &lt;li&gt;docs(agents): identifier-naming mandate (Phase 4.C) @leecalcote (#5083)&lt;/li&gt;
 &lt;li&gt;docs(agents): adopt identifier-naming MANDATORY boilerplate @leecalcote (#5082)&lt;/li&gt;
-&lt;li&gt;fix: align identifier naming — QueryParamOrganizationID, mapping-model json:ID, UI case-flips @leecalcote (#5081)&lt;/li&gt;
+&lt;li&gt;fix: align identifier naming - QueryParamOrganizationID, mapping-model json:ID, UI case-flips @leecalcote (#5081)&lt;/li&gt;
 &lt;li&gt;[server/dao] Harden auth/identity DAOs; fix UpdateIdentityPublicMetadata missing WHERE @jamieplu (#5079)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -3356,7 +4046,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;/h3&gt;
 &lt;p&gt;Thank you to our contributors for making this release possible:
 @jamieplu&lt;/p&gt;</description></item><item><title>v1.0.16</title><link>/cloud/reference/releases/v1.0.16/</link><pubDate>Tue, 21 Apr 2026 02:40:03 +0000</pubDate><guid>/cloud/reference/releases/v1.0.16/</guid><description>&lt;ul&gt;
-&lt;li&gt;[server] Fix profile design stats — accept camelCase query params from meshery/schemas @jamieplu (#5054)&lt;/li&gt;
+&lt;li&gt;[server] Fix profile design stats - accept camelCase query params from meshery/schemas @jamieplu (#5054)&lt;/li&gt;
 &lt;li&gt;[server] Eliminate logrus; route all logging through MeshKit @jamieplu (#5053)&lt;/li&gt;
 &lt;li&gt;fix(logs): cut production debug flood and polling access-log spam @alexquincy (#5048)&lt;/li&gt;
 &lt;/ul&gt;
@@ -3810,7 +4500,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 @dependabot, @dependabot[bot], @l5io, @marblom007, @meshery-ci, @pontusringblom and @yi-nuo426&lt;/p&gt;</description></item><item><title>v0.8.647</title><link>/cloud/reference/releases/v0.8.647/</link><pubDate>Wed, 14 Jan 2026 02:44:05 +0000</pubDate><guid>/cloud/reference/releases/v0.8.647/</guid><description>&lt;ul&gt;
 &lt;li&gt;bugfix: User account &amp;lsquo;country&amp;rsquo; and &amp;lsquo;region&amp;rsquo; values being overwritten on sign-in @leecalcote (#4774)&lt;/li&gt;
 &lt;li&gt;[Chore]: Update to Sistent v0.15.22 @l5io (#4773)&lt;/li&gt;
-&lt;li&gt;Remove support for Service Mesh Interface (SMI) @ritzorama (#4772)&lt;/li&gt;
+&lt;li&gt;Remove support for SMI @ritzorama (#4772)&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h3 id="-contributors" class="heading-link"&gt;
@@ -17054,7 +17744,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
  &lt;a href="#-api-specifications" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Refactor service mesh performance tags in schema.yml @leecalcote (#2850)&lt;/li&gt;
+&lt;li&gt;Refactor mesh-networking performance tags in schema.yml @leecalcote (#2850)&lt;/li&gt;
 &lt;li&gt;Complete rtk migration @sudhanshutech (#2791)&lt;/li&gt;
 &lt;/ul&gt;
 
@@ -17476,7 +18166,7 @@ ull; replaced with nullish coalescing @jamieplu (#5115)&lt;/li&gt;
 &lt;p&gt;&lt;strong&gt;General&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Update Token handlers with API standards @singh1203 (#2705)&lt;/li&gt;
-&lt;li&gt;[chore] Rename service mesh keys to cloud native infrastructure @dragon-slayer875 (#2595)&lt;/li&gt;
+&lt;li&gt;[chore] Rename mesh-networking keys to cloud native infrastructure @dragon-slayer875 (#2595)&lt;/li&gt;
 &lt;li&gt;Migrate connection APIs to follow API standards @Yashsharma1911 (#2711)&lt;/li&gt;
 &lt;li&gt;sistent bump @captain-Akshay (#2743)&lt;/li&gt;
 &lt;li&gt;learning-path theme colors @captain-Akshay (#2742)&lt;/li&gt;
